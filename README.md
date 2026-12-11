@@ -6,6 +6,7 @@ A helper package used by other Secure Trading packages.
 
 | Version | Changes                                               |
 |---------|-------------------------------------------------------|
+| 4.0.5   | Restore PHP 8.1 compatibility                         |
 | 4.0.4   | Correct version misalignment + denpendancy fixes      |
 | 4.0.1   | Deprecation fixes                                     |
 | 4.0.0   | PHP 8.1 and 8.2 compatibility.                        |
@@ -20,6 +21,7 @@ A helper package used by other Secure Trading packages.
 
 | Version | Changes                          |
 |---------|----------------------------------|
+| 4.0.5   | PHP 8.1 - 8.2                    |
 | 4.0.4   | PHP 8.2                          |
 | 4.0.1   | PHP 8.1 - 8.2                    |
 | 4.0.0   | PHP 8.1 - 8.2                    |
